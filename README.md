@@ -7,7 +7,7 @@
 
 Enables fixed-amount Nano (XNO) payments over x402 protocol.
 
-- Read the [**`exact`**](https://github.com/x402nano/schemes/exact.md)  scheme document
+- Read the [**`exact`**](https://github.com/x402nano/schemes/blob/main/exact.md)  scheme document
 - Find [`implementations`](https://github.com/x402nano/exact) of `exact` scheme for `Client`, `Resource Server` & `Facilitator`
 
 ## Related Projects
